@@ -1,0 +1,42 @@
+{
+  "bar.noAdapter": "未检测到蓝牙适配器",
+  "bar.off": "蓝牙适配器已关闭",
+  "bar.attention": "蓝牙键盘需要排查",
+  "bar.attentionCount": {
+    "other": "%1 把蓝牙键盘需要排查"
+  },
+  "bar.connected": "蓝牙键盘已就绪",
+  "bar.connectedCount": {
+    "other": "已连接 %1 把蓝牙键盘"
+  },
+  "bar.idle": "蓝牙键盘状态监测",
+  "adapter.missing": "无适配器",
+  "adapter.on": "已开启",
+  "adapter.off": "已关闭",
+  "filter.keyboardsOnly": "仅看键盘",
+  "filter.showAll": "全部 (+%1)",
+  "rule.bt001Title": "BT-001 · 未检测到蓝牙适配器",
+  "rule.bt001": "请检查无线硬件开关或蓝牙控制器状态，并打开 omablu 完整体检。",
+  "rule.bt002Title": "BT-002 · 蓝牙控制器未开启",
+  "rule.bt002": "开启蓝牙控制器后即可查看或连接你的键盘。",
+  "rule.bt003": "仅有历史记录——请让键盘进入快闪配对模式并用 omablu 扫描。",
+  "rule.bt004": "已信任但未配对——请打开 omablu 进行六位数字验证码配对。",
+  "rule.bt005": "已配对且已绑定——唤醒键盘后可直接连接。",
+  "rule.bt006": "已连接且已持久绑定。",
+  "rule.bt009": "状态待确认——请在 omablu 中复查后再操作。",
+  "rule.unbonded": "已配对但未持久绑定——建议在 omablu 中重新配对。",
+  "state.paired": "已配对",
+  "state.unpaired": "未配对",
+  "state.trusted": "已信任",
+  "state.untrusted": "未信任",
+  "state.connected": "已连接",
+  "state.disconnected": "未连接",
+  "action.powerOn": "开启蓝牙",
+  "action.connect": "连接",
+  "action.disconnect": "断开",
+  "action.rescue": "救援配对",
+  "empty.title": "暂未发现蓝牙键盘",
+  "empty.hint": "让键盘进入快闪配对模式，然后点击下方打开 omablu 限时扫描。",
+  "footer.openRescue": "打开 omablu 键盘救援",
+  "footer.readOnlyNote": "只读监测 · 右键状态栏图标可直达 omablu"
+}
